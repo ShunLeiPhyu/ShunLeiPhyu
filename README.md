@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Shun Lei Phyu 👋
 
-<!--
-**ShunLeiPhyu/ShunLeiPhyu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring data analyst in Canada with a background in business development. I'm studying for a Master of Data Analytics at the University of Niagara Falls Canada.
 
-Here are some ideas to get you started:
+**I'm looking for my first role in data analytics or business intelligence.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **[Visit my portfolio website](https://shunleiphyu.github.io)**
+
+## Tools
+
+Power BI, Tableau, Databricks, SQL, Python
+
+## Contact
+
+[LinkedIn](YOUR-LINKEDIN-LINK)
